@@ -113,10 +113,20 @@ Hey! I'm **Sunil Kumar**, a 3rd-year Computer Science undergraduate at **IIT Pat
 
 ## 📂 Projects
 
-<!-- Styled like your reference image using GitSkins -->
+<!-- Styled 2x2 Project Pin Cards -->
 <div align="center">
+  <a href="https://github.com/Vankudoth-Sunil-Kumar/Hybrid-Movie-Recommendation-System">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vankudoth-Sunil-Kumar&repo=Hybrid-Movie-Recommendation-System&theme=tokyonight&hide_border=true&bg_color=0d1117" width="48%" />
+  </a>
+  <a href="https://github.com/Vankudoth-Sunil-Kumar/gfg-solutions">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vankudoth-Sunil-Kumar&repo=gfg-solutions&theme=tokyonight&hide_border=true&bg_color=0d1117" width="48%" />
+  </a>
+  <br/>
+  <a href="https://github.com/Vankudoth-Sunil-Kumar/digitaltwin-ai">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vankudoth-Sunil-Kumar&repo=digitaltwin-ai&theme=tokyonight&hide_border=true&bg_color=0d1117" width="48%" />
+  </a>
   <a href="https://github.com/Vankudoth-Sunil-Kumar?tab=repositories">
-    <img src="https://gitskins.com/api/projects?username=Vankudoth-Sunil-Kumar&theme=dark" alt="Projects List" width="100%" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Vankudoth-Sunil-Kumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" width="48%" />
   </a>
 </div>
 
@@ -127,13 +137,13 @@ Hey! I'm **Sunil Kumar**, a 3rd-year Computer Science undergraduate at **IIT Pat
 ## 📊 Contributions & Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vankudoth-Sunil-Kumar&theme=tokyo_night" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vankudoth-Sunil-Kumar&theme=tokyonight" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vankudoth-Sunil-Kumar&theme=tokyo_night" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vankudoth-Sunil-Kumar&theme=tokyo_night" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Vankudoth-Sunil-Kumar&theme=tokyo_night" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Vankudoth-Sunil-Kumar&theme=tokyonight" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Vankudoth-Sunil-Kumar&theme=tokyonight" width="32%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Vankudoth-Sunil-Kumar&theme=tokyonight" width="32%" />
 </div>
 
 <br/>
@@ -142,9 +152,9 @@ Hey! I'm **Sunil Kumar**, a 3rd-year Computer Science undergraduate at **IIT Pat
 
 ## 📈 Activity & Contribution Snake
 
-<!-- Activity Graph like your reference image -->
+<!-- Streak Stats Card -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vankudoth-Sunil-Kumar&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vankudoth-Sunil-Kumar&theme=tokyonight&hide_border=true&background=0d1117" width="75%" alt="GitHub Streak" />
 </div>
 
 <br/>
