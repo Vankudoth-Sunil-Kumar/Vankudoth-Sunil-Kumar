@@ -2,14 +2,11 @@ name: Update Projects SVG
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
   push:
     branches:
       - main
-    paths:
-      - ".github/scripts/update_projects.py"
-      - ".github/workflows/update-projects.yml"
 
 jobs:
   update:
