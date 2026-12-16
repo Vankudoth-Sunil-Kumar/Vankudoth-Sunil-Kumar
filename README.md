@@ -113,20 +113,10 @@ Hey! I'm **Sunil Kumar**, a 3rd-year Computer Science undergraduate at **IIT Pat
 
 ## 📂 Projects
 
-<!-- Styled 2x2 Project Pin Cards -->
+<!-- Custom Terminal Projects Card (matches gitskins.com style) -->
 <div align="center">
-  <a href="https://github.com/Vankudoth-Sunil-Kumar/Hybrid-Movie-Recommendation-System">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vankudoth-Sunil-Kumar&repo=Hybrid-Movie-Recommendation-System&theme=tokyonight&hide_border=true&bg_color=0d1117" width="48%" />
-  </a>
-  <a href="https://github.com/Vankudoth-Sunil-Kumar/gfg-solutions">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vankudoth-Sunil-Kumar&repo=gfg-solutions&theme=tokyonight&hide_border=true&bg_color=0d1117" width="48%" />
-  </a>
-  <br/>
-  <a href="https://github.com/Vankudoth-Sunil-Kumar/digitaltwin-ai">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vankudoth-Sunil-Kumar&repo=digitaltwin-ai&theme=tokyonight&hide_border=true&bg_color=0d1117" width="48%" />
-  </a>
   <a href="https://github.com/Vankudoth-Sunil-Kumar?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api?username=Vankudoth-Sunil-Kumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" width="48%" />
+    <img src="./assets/projects.svg" alt="Projects List" width="100%" />
   </a>
 </div>
 
