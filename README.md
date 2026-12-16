@@ -47,7 +47,7 @@ Hey! I'm **Sunil Kumar**, a 3rd-year Computer Science undergraduate at **IIT Pat
 
 - 🚀 I enjoy building real-world projects, exploring emerging AI technologies, and solving challenging **DSA** problems.
 - 🧠 Hands-on experience in **Data Science & Analytics**, **Machine Learning**, **Deep Learning**, and **Generative AI** (**LLMs**, **RAG**, **LangChain**, **LangGraph**, **AI Agents**).
-- ☁️ Skilled in **DevOps & Cloud** with **Docker**, **Kubernetes**, and **AWS** (**EC2**, **S3**, **IAM**).
+- ☁️ Exploring **DevOps & Cloud** with **Docker**, **Kubernetes**, and **AWS** (**EC2**, **S3**, **IAM**).
 - 💡 Always eager to learn, build, collaborate, and turn innovative ideas into impactful solutions.
 
 <br/>
