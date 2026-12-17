@@ -122,7 +122,7 @@ Hey! I'm **Sunil Kumar**, a 3rd-year Computer Science undergraduate at **IIT Pat
 
 ---
 
-## 📊 Contributions & Stats
+##  Contributions & Stats
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vankudoth-Sunil-Kumar&theme=tokyonight" width="100%" />
