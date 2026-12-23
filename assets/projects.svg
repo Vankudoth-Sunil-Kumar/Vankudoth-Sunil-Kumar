@@ -22,24 +22,6 @@
   <g transform="translate(28, 76)">
     <rect width="410" height="168" rx="12" fill="#0b111e" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.2"/>
     <line x1="0" y1="30" x2="410" y2="30" stroke="#1e293b" stroke-width="1"/>
-    <text x="16" y="20" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">• Twiggy-Genie-Ai-Engineer</text>
-    <circle cx="392" cy="15" r="4" fill="#4ade80"/>
-
-    <text x="16" y="62" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700">Twiggy-Genie-Ai-Engineer _</text>
-    <text x="16" y="88" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">No description provided.</text>
-
-    <rect x="16" y="108" width="62" height="22" rx="11" fill="#0f172a" stroke="#334155" stroke-width="1"/>
-    <text x="47" y="123" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Python</text>
-
-    <text x="16" y="150" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">★ 0   updated 1d ago</text>
-
-    <circle cx="348" cy="100" r="24" fill="none" stroke="#1e293b" stroke-width="6"/>
-    <circle cx="348" cy="100" r="24" fill="none" stroke="#60a5fa" stroke-width="6" stroke-dasharray="112 151" stroke-linecap="round" transform="rotate(-90 348 100)"/>
-    <text x="348" y="104" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">74%</text>
-  </g>
-  <g transform="translate(462, 76)">
-    <rect width="410" height="168" rx="12" fill="#0b111e" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.2"/>
-    <line x1="0" y1="30" x2="410" y2="30" stroke="#1e293b" stroke-width="1"/>
     <text x="16" y="20" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">• zippto-night-owl-genai-analytics</text>
     <circle cx="392" cy="15" r="4" fill="#4ade80"/>
 
@@ -49,11 +31,29 @@
     <rect x="16" y="108" width="62" height="22" rx="11" fill="#0f172a" stroke="#334155" stroke-width="1"/>
     <text x="47" y="123" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Python</text>
 
-    <text x="16" y="150" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">★ 1   updated 1d ago</text>
+    <text x="16" y="150" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">★ 1   updated 4h ago</text>
 
     <circle cx="348" cy="100" r="24" fill="none" stroke="#1e293b" stroke-width="6"/>
     <circle cx="348" cy="100" r="24" fill="none" stroke="#60a5fa" stroke-width="6" stroke-dasharray="151 151" stroke-linecap="round" transform="rotate(-90 348 100)"/>
     <text x="348" y="104" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">100%</text>
+  </g>
+  <g transform="translate(462, 76)">
+    <rect width="410" height="168" rx="12" fill="#0b111e" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.2"/>
+    <line x1="0" y1="30" x2="410" y2="30" stroke="#1e293b" stroke-width="1"/>
+    <text x="16" y="20" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">• Twiggy-Genie-Ai-Engineer</text>
+    <circle cx="392" cy="15" r="4" fill="#4ade80"/>
+
+    <text x="16" y="62" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700">Twiggy-Genie-Ai-Engineer _</text>
+    <text x="16" y="88" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">No description provided.</text>
+
+    <rect x="16" y="108" width="62" height="22" rx="11" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="47" y="123" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Python</text>
+
+    <text x="16" y="150" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">★ 1   updated 4h ago</text>
+
+    <circle cx="348" cy="100" r="24" fill="none" stroke="#1e293b" stroke-width="6"/>
+    <circle cx="348" cy="100" r="24" fill="none" stroke="#60a5fa" stroke-width="6" stroke-dasharray="115 151" stroke-linecap="round" transform="rotate(-90 348 100)"/>
+    <text x="348" y="104" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">76%</text>
   </g>
   <g transform="translate(28, 264)">
     <rect width="410" height="168" rx="12" fill="#0b111e" fill-opacity="0.85" stroke="#1e293b" stroke-width="1.2"/>
@@ -67,7 +67,7 @@
     <rect x="16" y="108" width="46" height="22" rx="11" fill="#0f172a" stroke="#334155" stroke-width="1"/>
     <text x="39" y="123" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">C++</text>
 
-    <text x="16" y="150" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">★ 0   updated 1d ago</text>
+    <text x="16" y="150" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">★ 0   updated 2d ago</text>
 
     <circle cx="348" cy="100" r="24" fill="none" stroke="#1e293b" stroke-width="6"/>
     <circle cx="348" cy="100" r="24" fill="none" stroke="#f43f5e" stroke-width="6" stroke-dasharray="151 151" stroke-linecap="round" transform="rotate(-90 348 100)"/>
@@ -85,7 +85,7 @@
     <rect x="16" y="108" width="46" height="22" rx="11" fill="#0f172a" stroke="#334155" stroke-width="1"/>
     <text x="39" y="123" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">C++</text>
 
-    <text x="16" y="150" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">★ 1   updated 6d ago</text>
+    <text x="16" y="150" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">★ 1   updated 7d ago</text>
 
     <circle cx="348" cy="100" r="24" fill="none" stroke="#1e293b" stroke-width="6"/>
     <circle cx="348" cy="100" r="24" fill="none" stroke="#f43f5e" stroke-width="6" stroke-dasharray="137 151" stroke-linecap="round" transform="rotate(-90 348 100)"/>
